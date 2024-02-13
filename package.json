@@ -11,7 +11,7 @@
   },
   "scripts": {
     "postinstall": "wix sync-types",
-    "dev": "wix dev",
+    "dev": "node init && wix dev",
     "lint": "eslint .",
     "test": "vitest",
     "mockgen": "ts-node ./mockgen.ts"
